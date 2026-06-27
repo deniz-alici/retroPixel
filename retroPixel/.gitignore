@@ -1,0 +1,15 @@
+# Kisisel sirlar - ASLA pushlama!
+secrets.h
+
+# Derleme ciktilari
+build/
+.pio/
+*.o
+*.elf
+*.bin
+*.hex
+
+# IDE / OS
+.vscode/
+.DS_Store
+Thumbs.db
